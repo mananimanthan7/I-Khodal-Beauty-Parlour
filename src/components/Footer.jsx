@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { FaInstagram, FaWhatsapp, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
+import FooterLogo from '../assets/images/ilogo2-.png';
 
 const Footer = () => {
     return (
@@ -14,7 +15,7 @@ const Footer = () => {
                         viewport={{ once: true }}
                     >
                         <div className="flex items-center gap-2 mb-6">
-                            <img src="/src/assets/images/ilogo2-.png" alt="Logo" className="h-12 w-auto brightness-0 invert" />
+                            <img src={FooterLogo} alt="Logo" className="h-12 w-auto brightness-0 invert" />
                             <span className="text-2xl font-bold font-serif tracking-wide text-brand-gold">I KHODAL</span>
                         </div>
                         <p className="text-gray-400 mb-6 leading-relaxed">
